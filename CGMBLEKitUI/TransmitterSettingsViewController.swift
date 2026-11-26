@@ -593,15 +593,19 @@ private struct SensorLifeSettingsView: View {
 
     var body: some View {
         List {
-            Section(footer: footer) {
-                Picker(LocalizedString("Sensor Life", comment: "The title text for the sensor life setting"), selection: $sensorLifeDays) {
-                    ForEach(TransmitterManagerState.sensorLifeDaysRange, id: \.self) { days in
-                        Text(String(format: LocalizedString("%d days", comment: "The format string for a sensor life option in days (1: number of days)"), days)).tag(days)
+            Group {
+                Section(footer: footer) {
+                    Picker(LocalizedString("Sensor Life", comment: "The title text for the sensor life setting"), selection: $sensorLifeDays) {
+                        ForEach(TransmitterManagerState.sensorLifeDaysRange, id: \.self) { days in
+                            Text(String(format: LocalizedString("%d days", comment: "The format string for a sensor life option in days (1: number of days)"), days)).tag(days)
+                        }
                     }
+                    .pickerStyle(.wheel)
                 }
-                .pickerStyle(.wheel)
             }
+            .elaraRows()
         }
+        .elaraListBackground()
         .listStyle(.insetGrouped)
         .onChange(of: sensorLifeDays) { _, newValue in
             onChange(newValue)
