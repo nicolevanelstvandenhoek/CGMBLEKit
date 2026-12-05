@@ -1919,41 +1919,6 @@
         }
       }
     },
-    "Sensor expiration, including the countdown on the home screen, is calculated from the session start using this value." : {
-      "comment" : "The footer text for the sensor life picker",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Die Ablaufzeit des Sensors, einschließlich des Countdowns auf dem Startbildschirm, wird anhand dieses Werts ab Beginn der Sitzung berechnet."
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sensorens utløpstid, inkludert nedtellingen på startskjermen, beregnes fra sesjonens start ved hjelp av denne verdien."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Het verlopen van de sensor, inclusief het aftellen op het beginscherm, wordt met deze waarde berekend vanaf de start van de sessie."
-          }
-        },
-        "ro" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Expirarea senzorului, inclusiv numărătoarea inversă de pe ecranul principal, este calculată de la începutul sesiunii folosind această valoare."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "传感器有效期（包括主屏幕上的倒计时）是根据该值自会话开始时起计算的。"
-          }
-        }
-      }
-    },
     "Sensor Expired" : {
       "comment" : "Sensor expired status\nTitle describing past sensor sensor expiration",
       "localizations" : {
@@ -2375,6 +2340,41 @@
         }
       }
     },
+    "Sensor expiration, including the countdown on the home screen, is calculated from the session start using this value." : {
+      "comment" : "The footer text for the sensor life picker",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Ablaufzeit des Sensors, einschließlich des Countdowns auf dem Startbildschirm, wird anhand dieses Werts ab Beginn der Sitzung berechnet."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sensorens utløpstid, inkludert nedtellingen på startskjermen, beregnes fra sesjonens start ved hjelp av denne verdien."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Het verlopen van de sensor, inclusief het aftellen op het beginscherm, wordt met deze waarde berekend vanaf de start van de sessie."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expirarea senzorului, inclusiv numărătoarea inversă de pe ecranul principal, este calculată de la începutul sesiunii folosind această valoare."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "传感器有效期（包括主屏幕上的倒计时）是根据该值自会话开始时起计算的。"
+          }
+        }
+      }
+    },
     "Session Age" : {
       "comment" : "Title describing sensor session age",
       "localizations" : {
@@ -2763,6 +2763,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "状态"
+          }
+        }
+      }
+    },
+    "Temporary Sensor Issue" : {
+      "comment" : "Sensor reports a temporary sensor issue (???)",
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tijdelijk sensorprobleem"
           }
         }
       }
