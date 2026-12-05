@@ -1976,7 +1976,14 @@
     },
     "Temporary sensor issue" : {
       "comment" : "The description of sensor calibration state when the sensor reports a temporary sensor issue (???).",
-      "localizations" : {}
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tijdelijk sensorprobleem"
+          }
+        }
+      }
     },
     "Unknown characteristic" : {
       "comment" : "Error description",
